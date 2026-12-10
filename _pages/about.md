@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor of Finance at Copenhagen Business School.
+I am an Assistant Professor of Finance at Copenhagen Business School and a Research Fellow at the Danish Finance Institute.
 
 <p>
 My research interests include asset pricing, derivatives, financial econometrics, and macro-finance. <br/>
@@ -36,7 +36,7 @@ Email: <a href = "mailto: hyk.fi@cbs.dk">hyk.fi@cbs.dk</a>  <br/>
 : <font size="+0.5px"><li>Previously circulated under the title "What Interbank Rates Tell Us About Time-Varying Disaster Risk" </li></font>
 
 **[Volatility Risk and the Specification of the Pricing Kernel](https://doi.org/10.1093/rapstu/raag016)**  (with Steven Heston and Kris Jacobs) <!-- : <font size="+0.5px"><li><b>Revise and Resubmit, <i>Review of Financial Studies</i></b></li></font> -->
-: <font size="+0.5px"><li><b><i>Review of Asset Pricing Studies, Forthcoming</i></b></li></font>
+: <font size="+0.5px"><li><b><i>Review of Asset Pricing Studies, Forthcoming</i></b> (<a href="http://hyungjookim90.github.io/files/HJK_IA_final" target="_blank">Internet Appendix</a>)</li></font>
 : <font size="+0.5px"><li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997905">SSRN</a> | <a href="https://www.federalreserve.gov/econres/feds/the-pricing-kernel-in-options.htm">FEDS WP</a></li></font>
 : <font size="+0.5px"><li>Previously circulated under the title "The Pricing Kernel in Options" </li></font>
 <!-- : <font size="+0.5px"><li>Presentations: AFA (2023), CBOE Conference on Derivatives and Volatility (2022), SoFiE (2022), Finance Down Under (2022), K.U. Leuven, Rice University, Syracuse University, University of Houston, University of Liverpool </li></font> -->
