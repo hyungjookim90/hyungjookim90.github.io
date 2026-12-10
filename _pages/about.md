@@ -35,11 +35,11 @@ Email: <a href = "mailto: hyk.fi@cbs.dk">hyk.fi@cbs.dk</a>  <br/>
 : <font size="+0.5px"><li>Best Paper Award Semifinalist, FMA (2019)</li></font>
 : <font size="+0.5px"><li>Previously circulated under the title "What Interbank Rates Tell Us About Time-Varying Disaster Risk" </li></font>
 
-**[Volatility Risk and the Specification of the Pricing Kernel](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997905)**  (with Steven Heston and Kris Jacobs) <!-- : <font size="+0.5px"><li><b>Revise and Resubmit, <i>Review of Financial Studies</i></b></li></font> -->
+**[Volatility Risk and the Specification of the Pricing Kernel](https://doi.org/10.1093/rapstu/raag016)**  (with Steven Heston and Kris Jacobs) <!-- : <font size="+0.5px"><li><b>Revise and Resubmit, <i>Review of Financial Studies</i></b></li></font> -->
 : <font size="+0.5px"><li><b><i>Review of Asset Pricing Studies, Forthcoming</i></b></li></font>
 : <font size="+0.5px"><li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3997905">SSRN</a> | <a href="https://www.federalreserve.gov/econres/feds/the-pricing-kernel-in-options.htm">FEDS WP</a></li></font>
 : <font size="+0.5px"><li>Previously circulated under the title "The Pricing Kernel in Options" </li></font>
-<!-- : <font size="+0.5px"><li>Presentations: AFA (2023), CBOE Conference on Derivatives and Volatility (2022), SoFiE (2022), Finance Down Under (2022), K.U. Leuven, Syracuse University, University of Houston, University of Liverpool </li></font> -->
+<!-- : <font size="+0.5px"><li>Presentations: AFA (2023), CBOE Conference on Derivatives and Volatility (2022), SoFiE (2022), Finance Down Under (2022), K.U. Leuven, Rice University, Syracuse University, University of Houston, University of Liverpool </li></font> -->
 
 <br/>
 
@@ -61,7 +61,7 @@ Email: <a href = "mailto: hyk.fi@cbs.dk">hyk.fi@cbs.dk</a>  <br/>
 
 **[Capturing Heterogeneity: Machine Learning Approaches to Implied Volatility Forecasting](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6991419)** (with Dong Hwan Oh)
 : <font size="+0.5px"><li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6991419">SSRN</a> | <a href="https://www.federalreserve.gov/econres/feds/capturing-heterogeneity-machine-learning-approaches-to-implied-volatility-forecasting.htm">FEDS WP</a></li></font>
-: <font size="+0.5px"><li>Presentations: FinEML (2026)$^\dagger$, Federal Reserve Board (2026) </li></font>
+: <font size="+0.5px"><li>Presentations: FinEML (2026), Federal Reserve Board (2026) </li></font>
 
 <!-- **<span style="color: #52adc8;">Capturing Heterogeneity: Machine Learning Approaches to Option Pricing and Implied Volatility Forecasting</span>** (with Dong Hwan Oh) -->
 
